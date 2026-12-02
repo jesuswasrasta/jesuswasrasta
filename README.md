@@ -26,14 +26,14 @@ Some of the coding kata I use with teams: [Katalog](https://github.com/stars/jes
 
 ## 📚 Recent Repositories
 <!-- RECENT-REPOS:START -->
-- [hindsight-skills](https://github.com/jesuswasrasta/hindsight-skills) (fork) — No description (updated 2026-12-01)
-- [greenmask](https://github.com/jesuswasrasta/greenmask) (fork) — Database anonymization and test data management (updated 2026-12-01)
+- [Velm](https://github.com/jesuswasrasta/Velm) (fork) — A Miro alternative written in Rust. Native, not Electron: one process, 18.5 MB, and a canvas drawn straight on the GPU — so frame cost scales with what is on screen, not with what the board holds. Local SQLite boards, and an importer that reads Miro's own clipboard and .rtb backups. (updated 2026-12-01)
+- [KataSupermarket](https://github.com/jesuswasrasta/KataSupermarket) — The Supermarket coding kata, TDD version (updated 2026-06-02)
+- [KataSupermarket-workshop](https://github.com/jesuswasrasta/KataSupermarket-workshop) — Template repo for workshops with teams (updated 2026-01-22)
+- [PHPDojo](https://github.com/jesuswasrasta/PHPDojo) — My personal PHP Dojo (updated 2026-05-26)
+- [trivia-php](https://github.com/jesuswasrasta/trivia-php) — No description (updated 2024-04-04)
+- [hexagonal-architecture-php](https://github.com/jesuswasrasta/hexagonal-architecture-php) — A simple PHP app to explain hexagonal architecture, DDD, and other common design principles (updated 2026-06-21)
 - [jesuswasrasta](https://github.com/jesuswasrasta/jesuswasrasta) — No description (updated 2026-11-12)
-- [obsidian-skills](https://github.com/jesuswasrasta/obsidian-skills) (fork) — Claude Skills for Obsidian (updated 2026-11-11)
-- [slackcli](https://github.com/jesuswasrasta/slackcli) (fork) — Slack CLI for humans and AI agents. Read, send, search and reply across one or many Slack workspaces from the terminal. No Slack app needed. (updated 2026-10-21)
-- [KataSupermarket-PBT](https://github.com/jesuswasrasta/KataSupermarket-PBT) — Exploring Property-Based approach (updated 2023-09-11)
-- [opencode-openrouter-eu](https://github.com/jesuswasrasta/opencode-openrouter-eu) — OpenCode V2 plugin that restricts the OpenRouter model list to the models served from the European data region (updated 2026-10-22)
-- [ollama-rocm-webui-docker](https://github.com/jesuswasrasta/ollama-rocm-webui-docker) — Ollama and OpenWebUI on Docker, ROCm and AMD 6600RX GPU customizations (updated 2026-10-18)
+- [hindsight-skills](https://github.com/jesuswasrasta/hindsight-skills) (fork) — No description (updated 2026-12-01)
 <!-- RECENT-REPOS:END -->
 
 [All my repo](https://github.com/jesuswasrasta?tab=repositories)
