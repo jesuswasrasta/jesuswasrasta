@@ -26,9 +26,9 @@ Some of the coding kata I use with teams: [Katalog](https://github.com/stars/jes
 
 ## 📚 Recent Repositories
 <!-- RECENT-REPOS:START -->
+- [KataSupermarket](https://github.com/jesuswasrasta/KataSupermarket) — The Supermarket coding kata, TDD version (updated 2026-06-02)
 - [jesuswasrasta](https://github.com/jesuswasrasta/jesuswasrasta) — No description (updated 2026-11-12)
 - [Velm](https://github.com/jesuswasrasta/Velm) (fork) — A Miro alternative written in Rust. Native, not Electron: one process, 18.5 MB, and a canvas drawn straight on the GPU — so frame cost scales with what is on screen, not with what the board holds. Local SQLite boards, and an importer that reads Miro's own clipboard and .rtb backups. (updated 2026-12-01)
-- [KataSupermarket](https://github.com/jesuswasrasta/KataSupermarket) — The Supermarket coding kata, TDD version (updated 2026-06-02)
 - [KataSupermarket-workshop](https://github.com/jesuswasrasta/KataSupermarket-workshop) — Template repo for workshops with teams (updated 2026-01-22)
 - [PHPDojo](https://github.com/jesuswasrasta/PHPDojo) — My personal PHP Dojo (updated 2026-05-26)
 - [trivia-php](https://github.com/jesuswasrasta/trivia-php) — No description (updated 2024-04-04)
