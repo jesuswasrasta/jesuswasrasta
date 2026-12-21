@@ -26,6 +26,7 @@ Some of the coding kata I use with teams: [Katalog](https://github.com/stars/jes
 
 ## 📚 Recent Repositories
 <!-- RECENT-REPOS:START -->
+- [askgit](https://github.com/jesuswasrasta/askgit) (fork) — Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊 (updated 2026-12-20)
 - [jesuswasrasta](https://github.com/jesuswasrasta/jesuswasrasta) — No description (updated 2026-11-12)
 - [ebook2audiobook](https://github.com/jesuswasrasta/ebook2audiobook) (fork) — Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages! (updated 2026-12-10)
 - [KataSupermarket](https://github.com/jesuswasrasta/KataSupermarket) — The Supermarket coding kata, TDD version (updated 2026-06-02)
@@ -33,7 +34,6 @@ Some of the coding kata I use with teams: [Katalog](https://github.com/stars/jes
 - [KataSupermarket-workshop](https://github.com/jesuswasrasta/KataSupermarket-workshop) — Template repo for workshops with teams (updated 2026-01-22)
 - [PHPDojo](https://github.com/jesuswasrasta/PHPDojo) — My personal PHP Dojo (updated 2026-05-26)
 - [trivia-php](https://github.com/jesuswasrasta/trivia-php) — No description (updated 2024-04-04)
-- [hexagonal-architecture-php](https://github.com/jesuswasrasta/hexagonal-architecture-php) — A simple PHP app to explain hexagonal architecture, DDD, and other common design principles (updated 2026-06-21)
 <!-- RECENT-REPOS:END -->
 
 [All my repo](https://github.com/jesuswasrasta?tab=repositories)
