@@ -26,8 +26,8 @@ Some of the coding kata I use with teams: [Katalog](https://github.com/stars/jes
 
 ## 📚 Recent Repositories
 <!-- RECENT-REPOS:START -->
-- [git-incognito](https://github.com/jesuswasrasta/git-incognito) (fork) — A second, private git history inside any repo. Keep personal notes, local tooling and agent config out of shared and public repos, synced to your own remote and guarded against leaks. (updated 2026-12-22)
 - [jesuswasrasta](https://github.com/jesuswasrasta/jesuswasrasta) — No description (updated 2026-11-12)
+- [git-incognito](https://github.com/jesuswasrasta/git-incognito) (fork) — A second, private git history inside any repo. Keep personal notes, local tooling and agent config out of shared and public repos, synced to your own remote and guarded against leaks. (updated 2026-12-22)
 - [askgit](https://github.com/jesuswasrasta/askgit) (fork) — Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊 (updated 2026-12-20)
 - [ebook2audiobook](https://github.com/jesuswasrasta/ebook2audiobook) (fork) — Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages! (updated 2026-12-10)
 - [KataSupermarket](https://github.com/jesuswasrasta/KataSupermarket) — The Supermarket coding kata, TDD version (updated 2026-06-02)
